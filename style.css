@@ -1,0 +1,222 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+.cart.active {
+    right: 0;
+}
+body {
+    color: #333;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 9%;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+.logo {
+    font-size: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #333;
+}
+#cart-icon {
+    position: relative;
+    display: flex;
+    font-size: 30px;
+    cursor: pointer;
+}
+#cart-icon .cart-item-count {
+    position: absolute;
+    top: 0;
+    right: -6px;
+    width: 20px;
+    height: 20px;
+    background: #e35f26;
+    border-radius: 50%;
+    font-size: 12px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+}
+.shop {
+    padding: 100px 9% 30px;
+}
+.section-title {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.product-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+.product-box {
+    background-color: #f1f1f1db;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+.product-box .img-box {
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 300px;
+}
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.5s;
+    background: #fff;
+    padding: 4%;
+}
+.img-box img:hover {
+    transform: scale(1.1);
+}
+.product-box .product-title {
+    font-size: 20px;
+    margin: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+.product-box .price-and-cart {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price-and-cart .price {
+    font-size: 18px;
+    font-weight: 500;
+}
+.price-and-cart .add-cart {
+    padding: 10px;
+    background: #e35f26;
+    border-radius: 6px;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.cart {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 360px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 01);
+    padding: 65px 20px 40px;
+    z-index: 100;
+    overflow: auto;
+    transition: all 0.5s;
+}
+.cart-title {
+    text-align: center;
+    font-size: 30px;
+}
+.cart-box {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.cart-img-div {
+    width: 100px;
+    height: 200px;
+    padding: 0.2rem;
+    margin: 0.4rem;
+}
+.cart-box img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    object-fit: contain;
+    margin-top: 20px;
+}
+.cart-detail {
+    display: grid;
+    gap: 8px;
+    margin-right: auto;
+}
+.cart-product-title {
+    font-size: 16px;
+    line-height: 1;
+}
+.cart-price {
+    font-weight: 500;
+}
+.cart-quantity {
+    display: flex;
+    border: 1px solid #999;
+    border-radius: 6px;
+    width: 100px;
+}
+.cart-quantity button {
+    background: transparent;
+    width: 30px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+.cart-quantity #decrement {
+    color: #999;
+}
+.cart-quantity .number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    border-left: 1px solid #999;
+    border-right: 1px solid #999;
+    cursor: default;
+}
+.cart-remove {
+    font-size: 25px;
+    cursor: pointer;
+}
+.total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-top: 1px solid #999;
+    margin: 20px;
+    font-size: 18px;
+}
+.total-price {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+.btn-buy {
+    display: block;
+    padding: 10px 30px;
+    background: #e35f26;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #fff;
+    margin: 20px auto 0;
+    cursor: pointer;
+    border: none;
+}
+#cart-close {
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    font-size: 35px;
+    cursor: pointer;
+}
